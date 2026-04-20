@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there 👋, I'm Navaneetha Krishnan
 
-<!--
-**Navaneethakrishnan-omz/Navaneethakrishnan-omz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 💻 Software Developer
+- 🌱 Currently learning: Linux, Networking, Embedded Systems
+- 📍 Based in: Bangalore, India
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Technologies
+- **Languages:** C, C++, Python  
+- **Web:** HTML, CSS, JavaScript, React  
+- **Tools:** Git, Docker, VS Code  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 GitHub Stats
+![Navaneetha's GitHub stats](https://github-readme-stats.vercel.app/api?username=navaneetha-krishnan&show_icons=true)
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/navaneetha-krishnan-31235826a/
+- Email: navaneetha.krishnan@openmynz.com
+
+---
+⭐️ From Navaneetha Krishnan
